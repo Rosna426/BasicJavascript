@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Even or Odd Checker</title>
+</head>
+<body>
+  <h2>Check if Number is Even or Odd</h2>
+  <p id="result"></p>
+
+  <script>
+    function isEvenOrOdd(num) {
+      return (num % 2 === 0) ? 'Even' : 'Odd';
+    }
+
+    const number = 7;
+    document.getElementById('result').textContent = 
+      `Number ${number} is ${isEvenOrOdd(number)}`;
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Sum of Array</title>
+</head>
+<body>
+  <h2>Sum of Array Elements</h2>
+  <p id="result"></p>
+
+  <script>
+    function sumArray(arr) {
+      let sum = 0;
+      for(let num of arr) {
+        sum += num;
+      }
+      return sum;
+    }
+
+    const numbers = [1, 2, 3, 4, 5];
+    document.getElementById('result').textContent = 
+      `Sum of [${numbers}] is ${sumArray(numbers)}`;
+  </script>
+</body>
+</html>

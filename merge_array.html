@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Merge Arrays with Spread Operator</title>
+</head>
+<body>
+  <h2>Merge Arrays using Spread Operator</h2>
+  a = [1, 2]<br>
+  b = [3, 4]
+  <p id="result"></p>
+
+  <script>
+    const a = [1, 2];
+    const b = [3, 4];
+    const merged = [...a, ...b];
+
+    document.getElementById('result').textContent = 
+      `Merged array: [${merged}]`;
+  </script>
+</body>
+</html>
